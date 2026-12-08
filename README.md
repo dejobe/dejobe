@@ -1,4 +1,4 @@
-# Hi there! I'm AbdErraouf hemaizia Dev 👍🏻
+# Hi there! I'm DDJ Dev 👍🏻
 
 An independent software developer and freelancer passionate about building smart, high-performance, and efficient software solutions. I focus on clean code, robust system architecture, and modern user experiences.
 
